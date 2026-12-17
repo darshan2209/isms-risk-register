@@ -1,0 +1,361 @@
+{
+  "company": "Example Logistics GmbH (fictional sample company)",
+  "assets": [
+    {
+      "name": "Customer database",
+      "type": "Information / database",
+      "owner": "Operations Lead",
+      "criticality": "High",
+      "description": "Fictional sample: customer orders and contact records"
+    },
+    {
+      "name": "Employee laptops",
+      "type": "Endpoint",
+      "owner": "IT Lead",
+      "criticality": "High",
+      "description": "Fictional sample: staff laptops used in office and at home"
+    },
+    {
+      "name": "Email and collaboration suite",
+      "type": "Cloud service",
+      "owner": "IT Lead",
+      "criticality": "High",
+      "description": "Fictional sample: email, calendar and shared documents"
+    },
+    {
+      "name": "File storage (cloud)",
+      "type": "Cloud service",
+      "owner": "IT Lead",
+      "criticality": "Medium",
+      "description": "Fictional sample: shared drives and project files"
+    },
+    {
+      "name": "VPN gateway",
+      "type": "Network",
+      "owner": "IT Lead",
+      "criticality": "High",
+      "description": "Fictional sample: remote access gateway"
+    },
+    {
+      "name": "Backup system",
+      "type": "System",
+      "owner": "IT Lead",
+      "criticality": "High",
+      "description": "Fictional sample: cloud backups of database and files"
+    },
+    {
+      "name": "Office network",
+      "type": "Network",
+      "owner": "IT Lead",
+      "criticality": "Medium",
+      "description": "Fictional sample: LAN and Wi-Fi at the single office"
+    },
+    {
+      "name": "Finance and payroll records",
+      "type": "Information",
+      "owner": "Finance Lead",
+      "criticality": "High",
+      "description": "Fictional sample: invoices, payroll and bank details"
+    }
+  ],
+  "threats": [
+    {
+      "name": "Ransomware",
+      "category": "Malware",
+      "description": "Malicious encryption of systems or data"
+    },
+    {
+      "name": "Phishing and credential theft",
+      "category": "Social engineering",
+      "description": "Trick users into revealing credentials"
+    },
+    {
+      "name": "Unauthorised external access",
+      "category": "Intrusion",
+      "description": "Attacker gains access through exposed or weak controls"
+    },
+    {
+      "name": "Insider misuse",
+      "category": "Insider",
+      "description": "Staff access or share data beyond their role"
+    },
+    {
+      "name": "Supplier compromise",
+      "category": "Supply chain",
+      "description": "A supplier account or service is compromised"
+    },
+    {
+      "name": "Hardware failure or loss",
+      "category": "Availability",
+      "description": "Device failure, loss or theft"
+    },
+    {
+      "name": "Data leakage",
+      "category": "Disclosure",
+      "description": "Sensitive data sent or shared with wrong recipients"
+    },
+    {
+      "name": "Unpatched vulnerability exploitation",
+      "category": "Intrusion",
+      "description": "Known flaw exploited before patching"
+    }
+  ],
+  "risks": [
+    {
+      "asset": "Customer database",
+      "threat": "Ransomware",
+      "title": "Ransomware encrypts the customer database",
+      "likelihood": 3,
+      "impact": 5,
+      "treatment": "mitigate",
+      "owner": "IT Lead",
+      "review_date": "2027-03-01",
+      "status": "open",
+      "controls": [
+        {
+          "id": "8.13",
+          "lr": 1,
+          "ir": 1
+        },
+        {
+          "id": "8.7",
+          "lr": 1,
+          "ir": 0
+        }
+      ]
+    },
+    {
+      "asset": "Email and collaboration suite",
+      "threat": "Phishing and credential theft",
+      "title": "Phished account used to read and send mail as an employee",
+      "likelihood": 4,
+      "impact": 4,
+      "treatment": "mitigate",
+      "owner": "IT Lead",
+      "review_date": "2027-02-01",
+      "status": "open",
+      "controls": [
+        {
+          "id": "8.5",
+          "lr": 1,
+          "ir": 1
+        },
+        {
+          "id": "5.15",
+          "lr": 1,
+          "ir": 0
+        }
+      ]
+    },
+    {
+      "asset": "VPN gateway",
+      "threat": "Unauthorised external access",
+      "title": "Weak remote access allows external intrusion",
+      "likelihood": 3,
+      "impact": 5,
+      "treatment": "mitigate",
+      "owner": "IT Lead",
+      "review_date": "2027-02-15",
+      "status": "open",
+      "controls": [
+        {
+          "id": "8.5",
+          "lr": 1,
+          "ir": 0
+        },
+        {
+          "id": "8.2",
+          "lr": 1,
+          "ir": 0
+        }
+      ]
+    },
+    {
+      "asset": "Employee laptops",
+      "threat": "Hardware failure or loss",
+      "title": "Lost or stolen laptop exposes stored customer data",
+      "likelihood": 3,
+      "impact": 4,
+      "treatment": "mitigate",
+      "owner": "IT Lead",
+      "review_date": "2027-03-15",
+      "status": "open",
+      "controls": [
+        {
+          "id": "8.24",
+          "lr": 0,
+          "ir": 2
+        },
+        {
+          "id": "7.8",
+          "lr": 1,
+          "ir": 0
+        }
+      ]
+    },
+    {
+      "asset": "Finance and payroll records",
+      "threat": "Insider misuse",
+      "title": "Staff access payroll records outside their role",
+      "likelihood": 2,
+      "impact": 4,
+      "treatment": "mitigate",
+      "owner": "Finance Lead",
+      "review_date": "2027-01-20",
+      "status": "open",
+      "controls": [
+        {
+          "id": "8.3",
+          "lr": 1,
+          "ir": 0
+        },
+        {
+          "id": "8.15",
+          "lr": 0,
+          "ir": 1
+        }
+      ]
+    },
+    {
+      "asset": "File storage (cloud)",
+      "threat": "Data leakage",
+      "title": "Shared link exposes project files to external parties",
+      "likelihood": 4,
+      "impact": 3,
+      "treatment": "mitigate",
+      "owner": "Operations Lead",
+      "review_date": "2027-02-20",
+      "status": "open",
+      "controls": [
+        {
+          "id": "5.15",
+          "lr": 1,
+          "ir": 0
+        },
+        {
+          "id": "8.3",
+          "lr": 1,
+          "ir": 0
+        }
+      ]
+    },
+    {
+      "asset": "Backup system",
+      "threat": "Ransomware",
+      "title": "Backups deleted or encrypted during a ransomware incident",
+      "likelihood": 2,
+      "impact": 5,
+      "treatment": "mitigate",
+      "owner": "IT Lead",
+      "review_date": "2027-03-01",
+      "status": "open",
+      "controls": [
+        {
+          "id": "8.13",
+          "lr": 0,
+          "ir": 2
+        },
+        {
+          "id": "8.2",
+          "lr": 1,
+          "ir": 0
+        }
+      ]
+    },
+    {
+      "asset": "Office network",
+      "threat": "Unpatched vulnerability exploitation",
+      "title": "Unpatched network device exploited from the internet",
+      "likelihood": 3,
+      "impact": 4,
+      "treatment": "mitigate",
+      "owner": "IT Lead",
+      "review_date": "2027-01-31",
+      "status": "open",
+      "controls": [
+        {
+          "id": "8.9",
+          "lr": 1,
+          "ir": 0
+        },
+        {
+          "id": "8.16",
+          "lr": 0,
+          "ir": 1
+        }
+      ]
+    },
+    {
+      "asset": "Customer database",
+      "threat": "Supplier compromise",
+      "title": "Compromised supplier account accesses customer data",
+      "likelihood": 2,
+      "impact": 4,
+      "treatment": "transfer",
+      "owner": "Operations Lead",
+      "review_date": "2027-04-01",
+      "status": "open",
+      "controls": [
+        {
+          "id": "5.19",
+          "lr": 1,
+          "ir": 0
+        },
+        {
+          "id": "8.2",
+          "lr": 0,
+          "ir": 1
+        }
+      ]
+    },
+    {
+      "asset": "Employee laptops",
+      "threat": "Ransomware",
+      "title": "Malware spreads from one laptop across shared drives",
+      "likelihood": 3,
+      "impact": 3,
+      "treatment": "accept",
+      "owner": "IT Lead",
+      "review_date": "2027-06-01",
+      "status": "accepted",
+      "controls": [
+        {
+          "id": "8.7",
+          "lr": 1,
+          "ir": 0
+        }
+      ]
+    }
+  ],
+  "control_statuses": {
+    "5.1": "implemented",
+    "5.7": "in progress",
+    "5.15": "implemented",
+    "5.17": "implemented",
+    "5.19": "in progress",
+    "5.24": "in progress",
+    "5.31": "implemented",
+    "5.35": "not started",
+    "6.1": "implemented",
+    "6.2": "implemented",
+    "6.6": "implemented",
+    "7.4": "in progress",
+    "7.8": "implemented",
+    "7.10": "in progress",
+    "7.13": "implemented",
+    "8.2": "implemented",
+    "8.3": "implemented",
+    "8.5": "implemented",
+    "8.7": "implemented",
+    "8.9": "in progress",
+    "8.13": "implemented",
+    "8.15": "in progress",
+    "8.16": "not started",
+    "8.24": "implemented",
+    "8.34": "not started"
+  },
+  "control_applicability": {
+    "6.6": true,
+    "7.4": true
+  }
+}
