@@ -1,0 +1,177 @@
+[
+  {
+    "id": "5.1",
+    "title": "Policies for information security",
+    "theme": "Organizational",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(a) risk analysis and information system security policies"
+  },
+  {
+    "id": "5.7",
+    "title": "Threat intelligence",
+    "theme": "Organizational",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(a) and (e); threat intelligence informs risk analysis and vulnerability handling"
+  },
+  {
+    "id": "5.15",
+    "title": "Access control",
+    "theme": "Organizational",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(i) access control policies"
+  },
+  {
+    "id": "5.17",
+    "title": "Authentication information",
+    "theme": "Organizational",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(i) and (j); credential handling supports access control and MFA"
+  },
+  {
+    "id": "5.19",
+    "title": "Information security in supplier relationships",
+    "theme": "Organizational",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(d) supply chain security"
+  },
+  {
+    "id": "5.24",
+    "title": "Information security incident management planning and preparation",
+    "theme": "Organizational",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(b) incident handling"
+  },
+  {
+    "id": "5.31",
+    "title": "Legal, statutory, regulatory and contractual requirements",
+    "theme": "Organizational",
+    "nis2_relevant": true,
+    "nis2_note": "Supports identifying NIS2 and other legal duties; not itself an Art. 21(2) measure"
+  },
+  {
+    "id": "5.35",
+    "title": "Independent review of information security",
+    "theme": "Organizational",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(f) assessing effectiveness of risk-management measures"
+  },
+  {
+    "id": "6.1",
+    "title": "Screening",
+    "theme": "People",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(i) human resources security"
+  },
+  {
+    "id": "6.2",
+    "title": "Terms of employment",
+    "theme": "People",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(i) human resources security"
+  },
+  {
+    "id": "6.6",
+    "title": "Confidentiality or non-disclosure agreements",
+    "theme": "People",
+    "nis2_relevant": false,
+    "nis2_note": "Related to Art. 21(2)(i) HR security, but NDAs alone are not a listed Art. 21(2) measure"
+  },
+  {
+    "id": "7.4",
+    "title": "Physical security monitoring",
+    "theme": "Physical",
+    "nis2_relevant": false,
+    "nis2_note": "Supports asset protection under Art. 21(2)(i); physical monitoring is not separately listed in Art. 21(2)"
+  },
+  {
+    "id": "7.8",
+    "title": "Equipment siting and protection",
+    "theme": "Physical",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(c) business continuity and (i) asset management"
+  },
+  {
+    "id": "7.10",
+    "title": "Storage media",
+    "theme": "Physical",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(i) asset management and (h) cryptography for media protection"
+  },
+  {
+    "id": "7.13",
+    "title": "Equipment maintenance",
+    "theme": "Physical",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(e) security in maintenance of network and information systems"
+  },
+  {
+    "id": "8.2",
+    "title": "Privileged access rights",
+    "theme": "Technological",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(i) access control policies"
+  },
+  {
+    "id": "8.3",
+    "title": "Information access restriction",
+    "theme": "Technological",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(i) access control policies"
+  },
+  {
+    "id": "8.5",
+    "title": "Secure authentication",
+    "theme": "Technological",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(j) multi-factor and secure authentication solutions"
+  },
+  {
+    "id": "8.7",
+    "title": "Protection against malware",
+    "theme": "Technological",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(g) basic cyber hygiene and (e) vulnerability handling"
+  },
+  {
+    "id": "8.9",
+    "title": "Configuration management",
+    "theme": "Technological",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(e) security in development and maintenance, including configuration"
+  },
+  {
+    "id": "8.13",
+    "title": "Information backup",
+    "theme": "Technological",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(c) backup management and disaster recovery"
+  },
+  {
+    "id": "8.15",
+    "title": "Logging",
+    "theme": "Technological",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(b) incident handling and (f) effectiveness assessment"
+  },
+  {
+    "id": "8.16",
+    "title": "Monitoring activities",
+    "theme": "Technological",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(b) incident handling and (f) effectiveness assessment"
+  },
+  {
+    "id": "8.24",
+    "title": "Use of cryptography",
+    "theme": "Technological",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(h) policies on cryptography and encryption"
+  },
+  {
+    "id": "8.34",
+    "title": "Protection of information systems during audit testing",
+    "theme": "Technological",
+    "nis2_relevant": true,
+    "nis2_note": "Art. 21(2)(f) assessing effectiveness, without disrupting operations"
+  }
+]

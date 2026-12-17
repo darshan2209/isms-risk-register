@@ -1,0 +1,3 @@
+# Runtime: Python standard library only (sqlite3, argparse, csv).
+# Development / tests only:
+pytest>=8.0
